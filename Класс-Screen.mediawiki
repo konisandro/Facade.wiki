@@ -1,3 +1,23 @@
 Опустить экран 
 
-<img src="https://github.com/konisandro/Facade/blob/master/images/3.JPG?raw=true">
+<pre>
+#ifndef SCREEN_H
+#define SCREEN_H
+#include <QString>
+#include <iostream>
+
+using namespace std;
+
+class Screen
+{
+private:
+    QString description;
+public:
+    Screen(QString description);
+    void up();
+    void down();
+    QString toString();
+};
+
+#endif // SCREEN_H
+</pre>
