@@ -1,3 +1,24 @@
 Класс служит для уменьшения яркости света до 10%
 
-<img src="https://github.com/konisandro/Facade/blob/master/images/2.JPG?raw=true">
+<pre>
+#ifndef THEATERLIGHTS_H
+#define THEATERLIGHTS_H
+#include <QString>
+#include <iostream>
+
+using namespace std;
+
+class TheaterLights
+{
+private:
+    QString description;
+public:
+    TheaterLights(QString description);
+    void on();
+    void off();
+    void dim(int level);
+    QString toString();
+};
+
+#endif // THEATERLIGHTS_H 
+</pre>
