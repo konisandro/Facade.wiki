@@ -1,0 +1,7 @@
+Класс для: 
+#Включить усилитель
+#Связать с DVD
+#Включить режим окружающего звука
+#Установить громкость на 5
+
+<img src="https://github.com/konisandro/Facade/blob/master/images/5.JPG?raw=true">
