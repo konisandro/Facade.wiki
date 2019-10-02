@@ -1,3 +1,24 @@
 Класс для включения аппарата для попкторна и начала изготовления. 
 
-<img src="https://github.com/konisandro/Facade/blob/master/images/1.JPG?raw=true">
+<pre>
+#ifndef POPCORNPOPPER_H
+#define POPCORNPOPPER_H
+#include <QString>
+#include <iostream>
+
+using namespace std;
+
+class PopcornPopper
+{
+private:
+    QString description;
+public:
+    PopcornPopper(QString description);
+    void on();
+    void off();
+    void pop();
+    QString toString();
+};
+
+#endif // POPCORNPOPPER_H
+</pre>
