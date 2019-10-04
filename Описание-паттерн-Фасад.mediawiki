@@ -23,6 +23,14 @@
 
 <img src="https://github.com/konisandro/Facade/blob/master/images/fsdg.JPG?raw=true">
 
+Перед нами шесть классов.
+#Первый класс AMP отвечает за настройки звука DVD. Описание [[https://github.com/konisandro/Facade/wiki/%D0%9A%D0%BB%D0%B0%D1%81%D1%81-AMP|Класс AMP]] 
+#Класс DVD отвечает за сам проигрыватель и просмотр фильма. Описание [[https://github.com/konisandro/Facade/wiki/%D0%9A%D0%BB%D0%B0%D1%81%D1%81-DVD|Класс DVD]] 
+#Клаасс Light отвечает за яркость экрана. Описание [[https://github.com/konisandro/Facade/wiki/%D0%9A%D0%BB%D0%B0%D1%81%D1%81-Light|Класс Light]] 
+#Класс Pooper запускает машину для попкорна. Описание [[https://github.com/konisandro/Facade/wiki/%D0%9A%D0%BB%D0%B0%D1%81%D1%81-Pooper|Класс Pooper]] 
+#Класс Project запускает и настраивает проектор. Описание [[https://github.com/konisandro/Facade/wiki/%D0%9A%D0%BB%D0%B0%D1%81%D1%81-Project|Класс Project]] 
+#Класс Screen опускает экран для проектора. Описание [[https://github.com/konisandro/Facade/wiki/%D0%9A%D0%BB%D0%B0%D1%81%D1%81-Screen|Класс Screen]] 
+ 
 Паттерн Фасад способен упростить задачу.
 Мы берем сложную подсистему и для упрощения работы с ней реализуем фасадный класс, который предоставляет общий, более удобный интерфейс. 
 
